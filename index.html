@@ -1,0 +1,1578 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VedaBloom | Botanical Wellness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --green:#243f32;
+  --deep:#172d23;
+  --sage:#dfe8dc;
+  --cream:#f8f6f0;
+  --white:#fff;
+  --muted:#797c71;
+  --orange:#d28a58;
+  --border:#e4e2d9;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Onest',sans-serif;
+  background:var(--cream);
+  color:var(--green);
+}
+button,input{font-family:inherit}
+button{cursor:pointer}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%;object-fit:cover}
+.container{width:min(1240px,91%);margin:auto}
+.small-label{
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:11px;
+  font-weight:600;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  background:var(--green);
+  color:white;
+  padding:15px 23px;
+  border:1px solid var(--green);
+  font-size:13px;
+  transition:.3s;
+}
+.btn:hover{background:var(--deep)}
+.btn-light{
+  background:transparent;
+  color:var(--green);
+}
+.btn-light:hover{background:var(--green);color:white}
+.section{padding:100px 0}
+.section-heading{
+  display:flex;
+  align-items:end;
+  justify-content:space-between;
+  gap:25px;
+  margin-bottom:40px;
+}
+.section-heading h2{
+  font-size:clamp(32px,4vw,54px);
+  font-weight:500;
+  letter-spacing:-2px;
+  line-height:1.1;
+}
+.section-heading p{
+  font-size:14px;
+  color:var(--muted);
+  max-width:380px;
+  line-height:1.8;
+}
+
+/* Announcement */
+.announcement{
+  background:var(--green);
+  color:white;
+  text-align:center;
+  padding:11px;
+  font-size:11px;
+  letter-spacing:1.5px;
+}
+
+/* Navbar */
+.navbar{
+  height:78px;
+  border-bottom:1px solid var(--border);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 4.5%;
+  background:var(--cream);
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+.logo{
+  font-size:27px;
+  letter-spacing:-1.5px;
+  font-weight:700;
+}
+.logo span{color:var(--orange)}
+.nav-links{
+  display:flex;
+  gap:32px;
+  list-style:none;
+}
+.nav-links a{
+  font-size:13px;
+  transition:.2s;
+}
+.nav-links a:hover{color:var(--orange)}
+.nav-right{display:flex;gap:22px;align-items:center}
+.nav-action{
+  border:none;
+  background:none;
+  color:var(--green);
+  font-size:13px;
+}
+.cart-button{position:relative}
+.cart-count{
+  background:var(--orange);
+  color:white;
+  border-radius:50%;
+  width:18px;height:18px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font-size:10px;
+  margin-left:5px;
+}
+.menu-button{
+  display:none;
+  background:none;
+  border:none;
+  font-size:23px;
+  color:var(--green);
+}
+
+/* Hero */
+.hero{
+  display:grid;
+  grid-template-columns:1fr 1.05fr;
+  min-height:630px;
+  padding:30px 4.5%;
+  gap:25px;
+}
+.hero-content{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:50px 4% 50px 3%;
+}
+.hero-tag{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  margin-bottom:30px;
+}
+.dot{
+  width:8px;height:8px;
+  background:var(--orange);
+  border-radius:50%;
+}
+.hero h1{
+  font-size:clamp(55px,7.5vw,100px);
+  font-weight:500;
+  letter-spacing:-6px;
+  line-height:.98;
+  margin-bottom:28px;
+}
+.hero h1 em{
+  color:var(--orange);
+  font-style:normal;
+}
+.hero-description{
+  max-width:430px;
+  color:var(--muted);
+  line-height:1.9;
+  font-size:15px;
+  margin-bottom:30px;
+}
+.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}
+.hero-image{
+  min-height:570px;
+  position:relative;
+  overflow:hidden;
+  background:#d8ddce;
+}
+.hero-image img{height:100%;position:absolute}
+.hero-image-note{
+  position:absolute;
+  bottom:25px;
+  left:25px;
+  background:var(--cream);
+  padding:17px 20px;
+  max-width:220px;
+}
+.hero-image-note p{
+  font-size:12px;
+  line-height:1.6;
+}
+.hero-image-note strong{font-size:15px;display:block;margin-bottom:5px}
+
+/* Ticker */
+.ticker{
+  background:var(--green);
+  color:white;
+  padding:20px 0;
+  overflow:hidden;
+}
+.ticker-track{
+  display:flex;
+  justify-content:center;
+  gap:50px;
+  flex-wrap:wrap;
+  font-size:12px;
+  letter-spacing:2px;
+}
+.ticker-track span{white-space:nowrap}
+
+/* Intro */
+.intro{
+  text-align:center;
+  padding:100px 20px;
+  max-width:850px;
+  margin:auto;
+}
+.intro .small-label{color:var(--orange)}
+.intro h2{
+  font-size:clamp(35px,5vw,63px);
+  letter-spacing:-2.5px;
+  font-weight:400;
+  line-height:1.2;
+  margin:25px 0;
+}
+.intro h2 em{font-style:normal;color:var(--orange)}
+.intro p{
+  color:var(--muted);
+  max-width:650px;
+  margin:auto;
+  line-height:1.9;
+  font-size:15px;
+}
+
+/* Collections */
+.collections{
+  background:var(--sage);
+  padding:100px 0;
+}
+.collection-grid{
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:25px;
+}
+.collection-card{
+  position:relative;
+  overflow:hidden;
+  min-height:440px;
+  background:#cdd8ca;
+}
+.collection-card.small-card{min-height:300px}
+.collection-card img{
+  position:absolute;
+  inset:0;
+  height:100%;
+  transition:transform .6s;
+}
+.collection-card:hover img{transform:scale(1.04)}
+.collection-overlay{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(0deg,rgba(15,35,25,.65),transparent 60%);
+}
+.collection-text{
+  position:absolute;
+  bottom:30px;
+  left:30px;
+  right:30px;
+  color:white;
+}
+.collection-text h3{
+  font-size:36px;
+  font-weight:500;
+  letter-spacing:-1.5px;
+  margin:10px 0;
+}
+.collection-text p{font-size:13px;line-height:1.8;max-width:350px}
+.collection-text .btn{
+  margin-top:20px;
+  background:white;color:var(--green);
+  border-color:white;
+}
+.collection-stack{
+  display:grid;
+  gap:25px;
+}
+
+/* Product section */
+.shop{padding:100px 0}
+.filters{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:35px;
+}
+.filter-btn{
+  background:transparent;
+  border:1px solid var(--border);
+  color:var(--green);
+  padding:10px 17px;
+  font-size:12px;
+}
+.filter-btn.active{
+  background:var(--green);
+  color:white;
+  border-color:var(--green);
+}
+.product-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+}
+.product-card{min-width:0}
+.product-image{
+  aspect-ratio:4/5;
+  position:relative;
+  overflow:hidden;
+  background:#e4e8dc;
+}
+.product-image img{
+  height:100%;
+  transition:transform .5s;
+}
+.product-card:hover .product-image img{transform:scale(1.04)}
+.product-tag{
+  position:absolute;
+  top:14px;left:14px;
+  background:var(--cream);
+  padding:8px 11px;
+  font-size:10px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+.add-btn{
+  position:absolute;
+  bottom:12px;
+  right:12px;
+  left:12px;
+  border:1px solid var(--green);
+  background:var(--cream);
+  padding:13px;
+  color:var(--green);
+  font-size:12px;
+  transition:.3s;
+}
+.add-btn:hover{background:var(--green);color:white}
+.product-info{padding:17px 0}
+.product-info h3{font-size:15px;font-weight:500}
+.product-info p{
+  font-size:12px;
+  color:var(--muted);
+  margin-top:6px;
+}
+.product-price{
+  font-size:14px;
+  margin-top:10px;
+  font-weight:600;
+}
+.stars{color:var(--orange);font-size:12px;margin-top:7px}
+
+/* Bestseller */
+.bestseller{
+  background:var(--green);
+  color:white;
+  padding:100px 0;
+}
+.bestseller-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:65px;
+  align-items:center;
+}
+.bestseller-image{
+  height:500px;
+  background:#dce4d8;
+  overflow:hidden;
+}
+.bestseller-image img{height:100%}
+.bestseller-content .small-label{color:#d5b393}
+.bestseller-content h2{
+  font-size:clamp(35px,5vw,62px);
+  font-weight:400;
+  letter-spacing:-2px;
+  line-height:1.1;
+  margin:20px 0;
+}
+.bestseller-content p{
+  color:#c9d1c8;
+  line-height:1.9;
+  font-size:14px;
+  max-width:480px;
+}
+.bestseller-list{
+  margin:25px 0;
+  list-style:none;
+}
+.bestseller-list li{
+  border-bottom:1px solid rgba(255,255,255,.2);
+  padding:14px 0;
+  font-size:13px;
+}
+.bestseller-content .btn{
+  background:var(--cream);
+  color:var(--green);
+  border-color:var(--cream);
+}
+
+/* Botanical library */
+.botanical-library{padding:100px 0}
+.botanical-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+.botanical-card img{
+  aspect-ratio:3/4;
+  background:var(--sage);
+}
+.botanical-card h3{
+  font-size:19px;
+  font-weight:500;
+  margin:16px 0 8px;
+}
+.botanical-card p{
+  font-size:12px;
+  line-height:1.8;
+  color:var(--muted);
+}
+
+/* Manifesto */
+.manifesto{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  background:#e8e3d5;
+}
+.manifesto-image{min-height:500px}
+.manifesto-image img{height:100%}
+.manifesto-content{
+  padding:75px 10%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.manifesto-content h2{
+  font-size:clamp(35px,4.5vw,57px);
+  font-weight:400;
+  letter-spacing:-2px;
+  line-height:1.1;
+  margin:20px 0;
+}
+.manifesto-content p{
+  font-size:14px;
+  line-height:1.9;
+  color:var(--muted);
+  margin-bottom:25px;
+}
+
+/* Benefits */
+.benefits{padding:85px 0}
+.benefit-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:30px;
+}
+.benefit{
+  text-align:center;
+  padding:25px 15px;
+}
+.benefit-icon{font-size:30px;margin-bottom:20px}
+.benefit h3{font-size:16px;font-weight:500;margin-bottom:12px}
+.benefit p{
+  font-size:12px;
+  line-height:1.8;
+  color:var(--muted);
+}
+
+/* Ritual */
+.ritual{
+  background:var(--sage);
+  padding:100px 0;
+}
+.ritual-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+.ritual-card img{aspect-ratio:4/5}
+.ritual-card h3{
+  font-size:20px;
+  font-weight:500;
+  margin:20px 0 10px;
+}
+.ritual-card p{
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.8;
+}
+
+/* Gifting */
+.gifting{
+  padding:100px 0;
+  background:#e9e0d2;
+}
+.gifting-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+.gifting-image{height:470px}
+.gifting-image img{height:100%}
+.gifting-content h2{
+  font-size:clamp(35px,5vw,60px);
+  font-weight:400;
+  letter-spacing:-2px;
+  line-height:1.1;
+  margin:20px 0;
+}
+.gifting-content p{
+  font-size:14px;
+  color:var(--muted);
+  line-height:1.9;
+}
+.gifting-content ul{
+  list-style:none;
+  margin:25px 0;
+}
+.gifting-content li{
+  padding:13px 0;
+  border-bottom:1px solid #d1c6b7;
+  font-size:13px;
+}
+
+/* Quote */
+.quote{
+  padding:110px 20px;
+  text-align:center;
+}
+.quote h2{
+  font-size:clamp(30px,4.5vw,57px);
+  font-weight:400;
+  letter-spacing:-2px;
+  line-height:1.25;
+  max-width:850px;
+  margin:25px auto;
+}
+.quote h2 em{font-style:normal;color:var(--orange)}
+.quote p{font-size:12px;color:var(--muted)}
+
+/* FAQ */
+.faq{
+  background:var(--sage);
+  padding:100px 0;
+}
+.faq-layout{
+  display:grid;
+  grid-template-columns:.8fr 1.2fr;
+  gap:60px;
+}
+.faq-intro h2{
+  font-size:clamp(35px,4vw,55px);
+  font-weight:400;
+  letter-spacing:-2px;
+  margin:20px 0;
+}
+.faq-intro p{
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.9;
+}
+.faq-item{border-bottom:1px solid #c9d2c4}
+.faq-question{
+  width:100%;
+  padding:22px 0;
+  background:none;
+  border:none;
+  color:var(--green);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  text-align:left;
+  font-size:15px;
+}
+.faq-question span:last-child{
+  font-size:20px;
+  transition:transform .3s;
+}
+.faq-item.open .faq-question span:last-child{transform:rotate(45deg)}
+.faq-answer{
+  display:none;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.9;
+  padding:0 0 22px;
+}
+.faq-item.open .faq-answer{display:block}
+
+/* Newsletter */
+.newsletter{
+  padding:90px 20px;
+  background:var(--deep);
+  color:white;
+  text-align:center;
+}
+.newsletter h2{
+  font-size:clamp(35px,5vw,60px);
+  font-weight:400;
+  letter-spacing:-2px;
+  margin:20px 0;
+}
+.newsletter p{
+  font-size:13px;
+  color:#c4d0c6;
+  line-height:1.8;
+  max-width:500px;
+  margin:auto;
+}
+.newsletter-form{
+  display:flex;
+  max-width:480px;
+  margin:30px auto 0;
+}
+.newsletter-form input{
+  flex:1;
+  min-width:0;
+  padding:15px;
+  border:none;
+  background:white;
+  color:var(--green);
+  font-size:13px;
+}
+.newsletter-form button{
+  border:none;
+  background:var(--orange);
+  color:white;
+  padding:15px 22px;
+}
+
+/* Footer */
+.footer{
+  background:var(--deep);
+  color:white;
+  border-top:1px solid rgba(255,255,255,.15);
+  padding:60px 0 30px;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr 1fr;
+  gap:35px;
+  padding-bottom:50px;
+}
+.footer-logo{font-size:29px;font-weight:700;letter-spacing:-1px}
+.footer-logo span{color:var(--orange)}
+.footer-about{
+  color:#c4d0c6;
+  font-size:13px;
+  line-height:1.9;
+  max-width:320px;
+  margin-top:20px;
+}
+.footer h4{
+  font-size:12px;
+  letter-spacing:1px;
+  margin-bottom:20px;
+  text-transform:uppercase;
+}
+.footer-links{list-style:none}
+.footer-links li{margin-bottom:13px}
+.footer-links a{
+  color:#c4d0c6;
+  font-size:12px;
+}
+.footer-links a:hover{color:white}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);
+  padding-top:25px;
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+  color:#c4d0c6;
+  font-size:11px;
+}
+
+/* Cart */
+.cart-overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.45);
+  z-index:200;
+  opacity:0;
+  visibility:hidden;
+  transition:.3s;
+}
+.cart-overlay.open{opacity:1;visibility:visible}
+.cart-panel{
+  position:absolute;
+  right:0;top:0;
+  height:100%;
+  width:min(450px,100%);
+  background:var(--cream);
+  display:flex;
+  flex-direction:column;
+  transform:translateX(100%);
+  transition:.3s;
+}
+.cart-overlay.open .cart-panel{transform:translateX(0)}
+.cart-header{
+  padding:25px;
+  border-bottom:1px solid var(--border);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.cart-header h2{font-size:23px;font-weight:500}
+.cart-close{
+  background:none;border:none;
+  font-size:25px;color:var(--green);
+}
+.cart-items{
+  padding:20px;
+  flex:1;
+  overflow:auto;
+}
+.cart-item{
+  display:grid;
+  grid-template-columns:90px 1fr;
+  gap:15px;
+  margin-bottom:25px;
+}
+.cart-item img{height:110px}
+.cart-item h3{font-size:14px;font-weight:500;margin-bottom:8px}
+.cart-item p{font-size:13px}
+.cart-item-controls{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-top:10px;
+}
+.cart-item-controls button{
+  background:none;
+  border:1px solid var(--border);
+  padding:5px 10px;
+  color:var(--green);
+}
+.cart-footer{
+  padding:25px;
+  border-top:1px solid var(--border);
+}
+.cart-total{
+  display:flex;
+  justify-content:space-between;
+  font-size:15px;
+  margin-bottom:20px;
+}
+.cart-footer .btn{width:100%}
+.cart-empty{
+  text-align:center;
+  padding:50px 20px;
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* Toast */
+.toast{
+  position:fixed;
+  bottom:25px;
+  left:50%;
+  transform:translate(-50%,30px);
+  background:var(--green);
+  color:white;
+  padding:15px 25px;
+  font-size:13px;
+  z-index:300;
+  opacity:0;
+  transition:.3s;
+  pointer-events:none;
+}
+.toast.show{
+  opacity:1;
+  transform:translate(-50%,0);
+}
+
+/* Mobile menu */
+.mobile-nav{
+  display:none;
+  position:fixed;
+  top:78px;
+  left:0;right:0;
+  background:var(--cream);
+  z-index:99;
+  border-bottom:1px solid var(--border);
+  padding:25px;
+}
+.mobile-nav.open{display:block}
+.mobile-nav a{
+  display:block;
+  padding:15px 0;
+  border-bottom:1px solid var(--border);
+  font-size:14px;
+}
+
+/* Responsive */
+@media(max-width:900px){
+  .nav-links{display:none}
+  .menu-button{display:block}
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-content{padding:70px 20px}
+  .hero-image{min-height:500px}
+  .product-grid{grid-template-columns:repeat(2,1fr)}
+  .collection-grid{grid-template-columns:1fr}
+  .collection-stack{grid-template-columns:1fr 1fr}
+  .collection-card.small-card{min-height:350px}
+  .bestseller-grid,.gifting-grid{grid-template-columns:1fr}
+  .bestseller-image,.gifting-image{height:400px}
+  .manifesto{grid-template-columns:1fr}
+  .manifesto-image{height:400px}
+  .manifesto-content{padding:60px 8%}
+  .botanical-grid{grid-template-columns:repeat(2,1fr)}
+  .benefit-grid{grid-template-columns:repeat(2,1fr)}
+  .faq-layout{grid-template-columns:1fr;gap:35px}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .section{padding:70px 0}
+  .navbar{height:70px}
+  .logo{font-size:23px}
+  .nav-right{gap:14px}
+  .hero{padding:15px 4%}
+  .hero-content{padding:60px 5%}
+  .hero h1{letter-spacing:-3px}
+  .hero-image{min-height:400px}
+  .hero-image-note{bottom:15px;left:15px}
+  .section-heading{flex-direction:column;align-items:flex-start}
+  .section-heading h2{letter-spacing:-1.5px}
+  .collection-stack{grid-template-columns:1fr}
+  .collection-card,.collection-card.small-card{min-height:350px}
+  .product-grid{gap:15px}
+  .product-info h3{font-size:13px}
+  .product-info p{font-size:11px}
+  .product-price{font-size:13px}
+  .add-btn{padding:11px;font-size:11px}
+  .botanical-grid{gap:15px}
+  .botanical-card h3{font-size:17px}
+  .benefit-grid{gap:15px}
+  .benefit{padding:20px 5px}
+  .ritual-grid{grid-template-columns:1fr}
+  .ritual-card img{aspect-ratio:4/3}
+  .newsletter-form{flex-direction:column;gap:10px}
+  .newsletter-form button{padding:15px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:30px}
+  .footer-grid>div:first-child{grid-column:1/-1}
+  .footer-bottom{flex-direction:column}
+  .mobile-nav{top:70px}
+  .ticker-track{gap:20px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Announcement -->
+<div class="announcement">
+  FREE SHIPPING ON ORDERS OVER NPR 3,000
+</div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <a href="#" class="logo">Veda<span>Bloom</span></a>
+
+  <ul class="nav-links">
+    <li><a href="#shop">Shop</a></li>
+    <li><a href="#collections">Collections</a></li>
+    <li><a href="#botanicals">Our Botanicals</a></li>
+    <li><a href="#ritual">Rituals</a></li>
+    <li><a href="#story">Our Story</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <button class="nav-action cart-button" onclick="openCart()">
+      Bag <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="menu-button" onclick="mobileMenu()">☰</button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="#shop" onclick="mobileMenu()">Shop</a>
+  <a href="#collections" onclick="mobileMenu()">Collections</a>
+  <a href="#botanicals" onclick="mobileMenu()">Our Botanicals</a>
+  <a href="#ritual" onclick="mobileMenu()">Rituals</a>
+  <a href="#story" onclick="mobileMenu()">Our Story</a>
+</div>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-tag small-label">
+      <span class="dot"></span> Rooted in nature
+    </div>
+
+    <h1>Nature's<br>wisdom.<br><em>Your ritual.</em></h1>
+
+    <p class="hero-description">
+      Rediscover the beauty of ancient botanical wisdom through thoughtfully crafted wellness essentials. A little nature, a little ritual, a lot of care.
+    </p>
+
+    <div class="hero-buttons">
+      <a href="#shop" class="btn">Explore the collection ↗</a>
+      <a href="#story" class="btn btn-light">Our story</a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1400&q=85" alt="Botanical wellness products">
+    <div class="hero-image-note">
+      <p><strong>Nature, bottled.</strong>Gentle rituals inspired by the earth and its timeless wisdom.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Ticker -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span>✳ BOTANICAL WELLNESS</span>
+    <span>✳ MINDFUL LIVING</span>
+    <span>✳ NATURE INSPIRED</span>
+    <span>✳ PURE RITUALS</span>
+    <span>✳ BOTANICAL WELLNESS</span>
+  </div>
+</div>
+
+<!-- Intro -->
+<section class="intro">
+  <div class="small-label">A slower way to care</div>
+  <h2>Wellness isn't a destination.<br>It's a <em>daily ritual.</em></h2>
+  <p>
+    We believe that the simplest moments can become the most meaningful. VedaBloom brings together the goodness of botanicals and mindful rituals to help you reconnect with yourself, naturally.
+  </p>
+</section>
+
+<!-- Collections -->
+<section class="collections" id="collections">
+  <div class="container">
+    <div class="section-heading">
+      <h2>Explore our collections</h2>
+      <p>Thoughtfully curated essentials to bring nature's goodness into your everyday routine.</p>
+    </div>
+
+    <div class="collection-grid">
+      <div class="collection-card">
+        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1200&q=80" alt="Skin care botanicals">
+        <div class="collection-overlay"></div>
+        <div class="collection-text">
+          <span class="small-label">01 / Daily care</span>
+          <h3>Skin & Body</h3>
+          <p>Gentle botanical essentials for everyday nourishment.</p>
+          <a href="#shop" class="btn">Explore skincare ↗</a>
+        </div>
+      </div>
+
+      <div class="collection-stack">
+        <div class="collection-card small-card">
+          <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=1000&q=80" alt="Hair care">
+          <div class="collection-overlay"></div>
+          <div class="collection-text">
+            <span class="small-label">02 / Hair rituals</span>
+            <h3>Hair Care</h3>
+            <a href="#shop" class="btn">Discover ↗</a>
+          </div>
+        </div>
+
+        <div class="collection-card small-card">
+          <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80" alt="Wellness rituals">
+          <div class="collection-overlay"></div>
+          <div class="collection-text">
+            <span class="small-label">03 / Mindful living</span>
+            <h3>Wellness</h3>
+            <a href="#ritual" class="btn">Explore ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Shop -->
+<section class="shop container" id="shop">
+  <div class="section-heading">
+    <div>
+      <div class="small-label" style="margin-bottom:15px">Made with nature</div>
+      <h2>Shop our essentials</h2>
+    </div>
+    <p>Explore our thoughtfully crafted botanical collection, made to fit into your everyday rituals.</p>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" onclick="setFilter('All',this)">All products</button>
+    <button class="filter-btn" onclick="setFilter('Skin',this)">Skin & Body</button>
+    <button class="filter-btn" onclick="setFilter('Hair',this)">Hair Care</button>
+    <button class="filter-btn" onclick="setFilter('Wellness',this)">Wellness</button>
+  </div>
+
+  <div class="product-grid" id="products"></div>
+</section>
+
+<!-- Bestseller -->
+<section class="bestseller">
+  <div class="container bestseller-grid">
+    <div class="bestseller-image">
+      <img src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1200&q=80" alt="Botanical hair oil">
+    </div>
+    <div class="bestseller-content">
+      <div class="small-label">The community favourite</div>
+      <h2>A little love<br>for your hair.</h2>
+      <p>
+        Make your hair-care ritual a moment of calm. Our botanical hair oil is inspired by traditional plant-based care and the simple joy of slowing down.
+      </p>
+      <ul class="bestseller-list">
+        <li>✳ Inspired by botanical traditions</li>
+        <li>✳ Designed for mindful hair rituals</li>
+        <li>✳ A simple addition to your routine</li>
+      </ul>
+      <a href="#shop" class="btn">Shop hair care ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- Botanical library -->
+<section class="botanical-library container" id="botanicals">
+  <div class="section-heading">
+    <div>
+      <div class="small-label" style="margin-bottom:15px">Inspired by nature</div>
+      <h2>The botanical library</h2>
+    </div>
+    <p>Discover the plants, herbs and botanical ingredients that inspire our approach to everyday care.</p>
+  </div>
+
+  <div class="botanical-grid">
+    <div class="botanical-card">
+      <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=800&q=80" alt="Neem leaves">
+      <h3>Neem</h3>
+      <p>A botanical treasured in traditional wellness and skin-care practices.</p>
+    </div>
+    <div class="botanical-card">
+      <img src="https://images.unsplash.com/photo-1615485500704-8e990f9900f5?auto=format&fit=crop&w=800&q=80" alt="Turmeric">
+      <h3>Turmeric</h3>
+      <p>A golden botanical with a long history in traditional skin-care rituals.</p>
+    </div>
+    <div class="botanical-card">
+      <img src="https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=800&q=80" alt="Ashwagandha botanical">
+      <h3>Ashwagandha</h3>
+      <p>Rooted in traditional Ayurvedic wellness and mindful living.</p>
+    </div>
+    <div class="botanical-card">
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80" alt="Aloe vera">
+      <h3>Aloe Vera</h3>
+      <p>A familiar plant loved in many traditional soothing routines.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Manifesto -->
+<section class="manifesto" id="story">
+  <div class="manifesto-image">
+    <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=80" alt="Nature and sunlight">
+  </div>
+  <div class="manifesto-content">
+    <div class="small-label">Our philosophy</div>
+    <h2>Less noise.<br>More nature.</h2>
+    <p>
+      We are inspired by the timeless relationship between people and plants. VedaBloom is an invitation to embrace simplicity, intentional living and everyday moments of care.
+    </p>
+    <p>
+      From botanical ingredients to mindful routines, we believe that wellness can begin with something as simple as taking a moment for yourself.
+    </p>
+    <a href="#newsletter" class="btn">Join our journey ↗</a>
+  </div>
+</section>
+
+<!-- Benefits -->
+<section class="benefits container">
+  <div class="section-heading">
+    <h2>The VedaBloom promise</h2>
+    <p>Our philosophy is rooted in simplicity, thoughtful choices and a more mindful approach to everyday care.</p>
+  </div>
+
+  <div class="benefit-grid">
+    <div class="benefit">
+      <div class="benefit-icon">✳</div>
+      <h3>Botanical inspiration</h3>
+      <p>Inspired by the richness of plant-based traditions.</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">♡</div>
+      <h3>Mindful routines</h3>
+      <p>Products designed to encourage moments of self-care.</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">❋</div>
+      <h3>Thoughtful choices</h3>
+      <p>We value simplicity, intention and meaningful ingredients.</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">☼</div>
+      <h3>Inspired by nature</h3>
+      <p>Celebrating the beauty and inspiration of the natural world.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Ritual -->
+<section class="ritual" id="ritual">
+  <div class="container">
+    <div class="section-heading">
+      <h2>Make it a ritual</h2>
+      <p>Small moments of care can make ordinary days feel a little more meaningful.</p>
+    </div>
+
+    <div class="ritual-grid">
+      <div class="ritual-card">
+        <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80" alt="Morning ritual">
+        <h3>01. Begin gently</h3>
+        <p>Give yourself a few quiet minutes in the morning to breathe, reset and begin the day with intention.</p>
+      </div>
+      <div class="ritual-card">
+        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=80" alt="Skin care ritual">
+        <h3>02. Nourish yourself</h3>
+        <p>Bring simple botanical-inspired care into your daily routine and enjoy the process.</p>
+      </div>
+      <div class="ritual-card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80" alt="Nature walk">
+        <h3>03. Return to nature</h3>
+        <p>Step outdoors, notice the world around you and reconnect with the natural rhythms of life.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gifting -->
+<section class="gifting">
+  <div class="container gifting-grid">
+    <div class="gifting-image">
+      <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=1200&q=80" alt="Thoughtful gift">
+    </div>
+    <div class="gifting-content">
+      <div class="small-label">Give something meaningful</div>
+      <h2>A gift of<br>everyday care.</h2>
+      <p>
+        Thoughtful botanical-inspired gifts for birthdays, celebrations, or simply to remind someone to take a moment for themselves.
+      </p>
+      <ul>
+        <li>✳ Thoughtfully curated collections</li>
+        <li>✳ Gifts inspired by mindful living</li>
+        <li>✳ A meaningful way to show you care</li>
+      </ul>
+      <a href="#shop" class="btn">Explore gift ideas ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- Quote -->
+<section class="quote">
+  <div class="small-label">A thought to carry</div>
+  <h2>"The art of living is in the little things. Find beauty in your <em>daily rituals.</em>"</h2>
+  <p>THE VEDABLOOM PHILOSOPHY</p>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container faq-layout">
+    <div class="faq-intro">
+      <div class="small-label">Curious minds</div>
+      <h2>Frequently asked questions</h2>
+      <p>Here are a few things you might want to know about VedaBloom, our products and our approach to botanical wellness.</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>What is VedaBloom?</span><span>+</span>
+        </button>
+        <div class="faq-answer">
+          VedaBloom is a botanical-inspired wellness and self-care brand rooted in nature, mindful living and inspiration from traditional plant-based practices.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Are your products suitable for everyone?</span><span>+</span>
+        </button>
+        <div class="faq-answer">
+          Product suitability varies depending on ingredients and individual sensitivities. We recommend reviewing each product's ingredient list and performing a patch test before use.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>How do I use your products?</span><span>+</span>
+        </button>
+        <div class="faq-answer">
+          Each product should be used according to its individual instructions. Please refer to the product packaging for directions and precautions.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Do you offer delivery?</span><span>+</span>
+        </button>
+        <div class="faq-answer">
+          Delivery options, shipping fees and delivery timelines can be provided at checkout or through our customer-support team.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>How can I contact VedaBloom?</span><span>+</span>
+        </button>
+        <div class="faq-answer">
+          You can contact our team through the contact information listed on our website. We will be happy to help.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter" id="newsletter">
+  <div class="small-label">A little nature in your inbox</div>
+  <h2>Let's bloom together.</h2>
+  <p>Join our community for botanical inspiration, mindful rituals, product stories and occasional surprises.</p>
+  <form class="newsletter-form" onsubmit="subscribe(event)">
+    <input type="email" placeholder="Your email address" required>
+    <button type="submit">Join us ↗</button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#" class="footer-logo">Veda<span>Bloom</span></a>
+        <p class="footer-about">
+          Inspired by nature. Rooted in mindful living. Discover a simpler way to care for yourself and the world around you.
+        </p>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="#shop">Shop all</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#botanicals">Botanicals</a></li>
+          <li><a href="#ritual">Rituals</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Discover</h4>
+        <ul class="footer-links">
+          <li><a href="#story">Our story</a></li>
+          <li><a href="#botanicals">Ingredients</a></li>
+          <li><a href="#newsletter">Our community</a></li>
+          <li><a href="#faq">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@vedabloom.com">Email us</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+          <li><a href="#">Instagram ↗</a></li>
+          <li><a href="#">Facebook ↗</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 VedaBloom. All rights reserved.</span>
+      <span>Inspired by nature, made for mindful living.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Cart -->
+<div class="cart-overlay" id="cartOverlay" onclick="overlayClose(event)">
+  <div class="cart-panel">
+    <div class="cart-header">
+      <h2>Your shopping bag</h2>
+      <button class="cart-close" onclick="closeCart()">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cartTotal">NPR 0</strong>
+      </div>
+      <button class="btn" onclick="checkout()">Proceed to checkout →</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* Products */
+const items=[
+  {
+    id:1,
+    name:"Botanical Hair Oil",
+    desc:"A nourishing hair ritual",
+    category:"Hair",
+    price:1250,
+    tag:"Bestseller",
+    image:"https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    id:2,
+    name:"Neem Face Cleanser",
+    desc:"Gentle daily cleansing",
+    category:"Skin",
+    price:950,
+    tag:"Daily ritual",
+    image:"https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    id:3,
+    name:"Aloe Body Lotion",
+    desc:"Everyday body nourishment",
+    category:"Skin",
+    price:1150,
+    tag:"Botanical",
+    image:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    id:4,
+    name:"Herbal Wellness Blend",
+    desc:"Inspired by mindful rituals",
+    category:"Wellness",
+    price:1450,
+    tag:"New",
+    image:"https://images.unsplash.com/photo-1543362906-acfc16c67564?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    id:5,
+    name:"Turmeric Face Mask",
+    desc:"A botanical-inspired mask",
+    category:"Skin",
+    price:850,
+    tag:"Natural ritual",
+    image:"https://images.unsplash.com/photo-1615485500704-8e990f9900f5?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    id:6,
+    name:"Scalp Care Oil",
+    desc:"A mindful scalp ritual",
+    category:"Hair",
+    price:1350,
+    tag:"Hair care",
+    image:"https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    id:7,
+    name:"Botanical Bath Blend",
+    desc:"Slow down and unwind",
+    category:"Wellness",
+    price:1050,
+    tag:"Relax",
+    image:"https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    id:8,
+    name:"Aloe Botanical Gel",
+    desc:"A simple skin-care staple",
+    category:"Skin",
+    price:750,
+    tag:"Everyday",
+    image:"https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=80"
+  }
+];
+
+let cart={};
+let currentFilter="All";
+
+/* Safe image fallback */
+const fallbackImage=
+"https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1000&q=80";
+
+function setImageFallback(img){
+  img.addEventListener("error",function(){
+    if(this.dataset.fallbackApplied)return;
+    this.dataset.fallbackApplied="true";
+    this.src=fallbackImage;
+  });
+}
+
+document.querySelectorAll("img").forEach(setImageFallback);
+
+/* Render products */
+function render(filter="All"){
+  currentFilter=filter;
+  const grid=document.getElementById("products");
+
+  const filtered=items.filter(item=>
+    filter==="All" || item.category===filter
+  );
+
+  grid.innerHTML=filtered.map(item=>`
+    <article class="product-card">
+      <div class="product-image">
+        <img src="${item.image}" alt="${item.name}" loading="lazy">
+        <span class="product-tag">${item.tag}</span>
+        <button class="add-btn" onclick="add(${item.id})">
+          Add to bag +
+        </button>
+      </div>
+      <div class="product-info">
+        <h3>${item.name}</h3>
+        <p>${item.desc}</p>
+        <div class="stars">★★★★★</div>
+        <div class="product-price">NPR ${item.price.toLocaleString()}</div>
+      </div>
+    </article>
+  `).join("");
+
+  grid.querySelectorAll("img").forEach(setImageFallback);
+}
+
+/* Filter */
+function setFilter(cat,btn){
+  document.querySelectorAll(".filter-btn").forEach(b=>
+    b.classList.remove("active")
+  );
+  btn.classList.add("active");
+  render(cat);
+}
+
+/* Cart */
+function add(id){
+  cart[id]=(cart[id]||0)+1;
+  update();
+  toast("Added to your bag ✳");
+}
+
+function qty(id,n){
+  cart[id]+=n;
+  if(cart[id]<=0)delete cart[id];
+  update();
+}
+
+function removeItem(id){
+  delete cart[id];
+  update();
+}
+
+function update(){
+  const count=Object.values(cart).reduce((a,b)=>a+b,0);
+  document.getElementById("cartCount").textContent=count;
+
+  const cartItems=document.getElementById("cartItems");
+  const entries=Object.entries(cart);
+
+  if(entries.length===0){
+    cartItems.innerHTML=`
+      <div class="cart-empty">
+        <p>Your bag is waiting for a little nature.</p>
+        <p style="margin-top:15px">Explore our collection to get started.</p>
+      </div>`;
+    document.getElementById("cartTotal").textContent="NPR 0";
+    return;
+  }
+
+  let total=0;
+
+  cartItems.innerHTML=entries.map(([id,quantity])=>{
+    const item=items.find(p=>p.id===Number(id));
+    if(!item)return "";
+
+    total+=item.price*quantity;
+
+    return `
+      <div class="cart-item">
+        <img src="${item.image}" alt="${item.name}">
+        <div>
+          <h3>${item.name}</h3>
+          <p>NPR ${item.price.toLocaleString()}</p>
+          <div class="cart-item-controls">
+            <button onclick="qty(${id},-1)">−</button>
+            <span>${quantity}</span>
+            <button onclick="qty(${id},1)">+</button>
+            <button onclick="removeItem(${id})">Remove</button>
+          </div>
+        </div>
+      </div>
+    `;
+  }).join("");
+
+  cartItems.querySelectorAll("img").forEach(setImageFallback);
+  document.getElementById("cartTotal").textContent=
+    "NPR "+total.toLocaleString();
+}
+
+function openCart(){
+  document.getElementById("cartOverlay").classList.add("open");
+  document.body.style.overflow="hidden";
+}
+
+function closeCart(){
+  document.getElementById("cartOverlay").classList.remove("open");
+  document.body.style.overflow="";
+}
+
+function overlayClose(event){
+  if(event.target.id==="cartOverlay")closeCart();
+}
+
+function checkout(){
+  if(Object.keys(cart).length===0){
+    toast("Your bag is empty");
+    return;
+  }
+  toast("Checkout integration is coming soon!");
+}
+
+/* FAQ */
+function toggleFaq(button){
+  const item=button.closest(".faq-item");
+  item.classList.toggle("open");
+}
+
+/* Newsletter demo */
+function subscribe(event){
+  event.preventDefault();
+  toast("Thank you for joining VedaBloom ✳");
+  event.target.reset();
+}
+
+/* Mobile navigation */
+function mobileMenu(){
+  document.getElementById("mobileNav").classList.toggle("open");
+}
+
+/* Toast */
+let toastTimer;
+function toast(msg){
+  const el=document.getElementById("toast");
+  el.textContent=msg;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>el.classList.remove("show"),2800);
+}
+
+/* Init */
+render();
+update();
+</script>
+
+</body>
+</html>
